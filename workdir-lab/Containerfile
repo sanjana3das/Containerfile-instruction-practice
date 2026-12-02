@@ -1,0 +1,8 @@
+FROM ubuntu
+WORKDIR /opt/cloudnova
+RUN touch app.txt
+WORKDIR logs
+RUN touch server.log
+ENTRYPOINT ["sleep"]
+CMD ["infinity"]
+
