@@ -1,0 +1,6 @@
+FROM ubuntu
+WORKDIR /opt/cloudnova
+RUN touch app.txt
+RUN chown nobody:nogroup /opt/cloudnova
+USER nobody
+CMD ["sleep","infinity"]
