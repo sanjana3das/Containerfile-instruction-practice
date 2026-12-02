@@ -1,0 +1,5 @@
+FROM 	ubuntu:24.04
+WORKDIR /opt/cloudnova
+USER nobody
+CMD ["sleep","infinity"]
+
