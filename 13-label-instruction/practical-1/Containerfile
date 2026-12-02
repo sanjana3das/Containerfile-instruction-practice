@@ -1,0 +1,8 @@
+FROM ubuntu:24.04
+LABEL Application="CloudNova" \
+      Version="1.0.0"\
+      Maintainer="Devops team"\
+      Description="CloudNova containerized application" \
+      Environment="Production" \
+      Vendor="CloudNova Technologies"
+
