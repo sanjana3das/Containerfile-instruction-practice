@@ -1,0 +1,11 @@
+FROM ubuntu:24.04
+
+WORKDIR /opt/cloudnova
+
+COPY app.sh .
+
+RUN chmod +x app.sh
+
+ENTRYPOINT ["./app.sh"]
+
+CMD ["production"]
