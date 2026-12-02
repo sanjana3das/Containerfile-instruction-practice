@@ -1,0 +1,4 @@
+FROM ubuntu:24.04
+WORKDIR /opt/cloudnova
+COPY start.sh .
+CMD ["./start.sh"]
