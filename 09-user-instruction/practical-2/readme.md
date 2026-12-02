@@ -142,7 +142,11 @@ Observed:
 -rw-r--r-- 1 root   root    0 app.txt
 -rw-r--r-- 1 nobody nogroup 0 runtime.txt
 ```
+##To Override:
+podman run -d --name cloudnova-override --user root cloudnova-user:v2
 
+verify:
+podman exec cloudnova-override whoami
 ## 8. Key Learnings
 
 - `USER` sets the default user for subsequent Containerfile instructions and runtime execution.
