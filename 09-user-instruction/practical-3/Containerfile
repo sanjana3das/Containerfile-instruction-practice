@@ -1,0 +1,6 @@
+FROM ubuntu
+WORKDIR /opt/cloudnova
+COPY --chown=nobody:nogroup . .
+USER nobody
+CMD ["sleep","infinity"]
+
