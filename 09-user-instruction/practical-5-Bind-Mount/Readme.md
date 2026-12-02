@@ -1,4 +1,4 @@
-# Practical 7 – Non-Root User with Bind Mounts
+# Practical 5 – Non-Root User with Bind Mounts
 
 ## Objective
 
