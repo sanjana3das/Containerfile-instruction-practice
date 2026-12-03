@@ -1,0 +1,5 @@
+FROM ubuntu:24.04
+LABEL app="CloudNova" \
+      environment="development" \
+      team="Devops" \
+      vendor="CloudNova Technologies" \

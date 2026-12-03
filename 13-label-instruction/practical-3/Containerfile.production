@@ -1,0 +1,10 @@
+FROM localhost/cloudnova-base:v1
+LABEL environment="production"\
+      version="2.0.0."\
+
+LABEL org.opencontainers.image.title="CloudNova"
+LABEL org.opencontainers.image.version="1.0.0"
+LABEL org.opencontainers.image.description="CloudNova API application"
+LABEL org.opencontainers.image.vendor="CloudNova Technologies"
+LABEL org.opencontainers.image.licenses="Apache-2.0"
+
