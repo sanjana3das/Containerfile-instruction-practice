@@ -1,0 +1,4 @@
+FROM ubuntu
+STOPSIGNAL SIGQUIT
+CMD ["sleep","infinity"]
+
