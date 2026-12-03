@@ -1,0 +1,4 @@
+FROM ubuntu
+VOLUME /opt/cloudnova/data
+CMD ["sleep","infinity"]
+
