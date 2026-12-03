@@ -1,0 +1,5 @@
+FROM ubuntu:24.04
+LABEL app="CloudNova" \
+      version="2.0.0" \
+       environment="development" \
+
