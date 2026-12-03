@@ -1,0 +1,3 @@
+FROM cloudnova-base:v1
+
+RUN echo "I am executing from CHILD Containerfile"
