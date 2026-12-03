@@ -1,0 +1,6 @@
+FROM ubuntu
+SHELL ["/bin/bash","-c"]
+RUN echo "BASH_VERSION=$BASH_VERSION" && \
+    echo "BASH=$BASH"
+CMD ["sleep","infinity"]
+
