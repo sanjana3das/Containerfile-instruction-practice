@@ -1,0 +1,3 @@
+FROM ubuntu:24.04
+ONBUILD ADD website.tar.gz /opt/cloudnova
+CMD ["sleep","infinity"]
