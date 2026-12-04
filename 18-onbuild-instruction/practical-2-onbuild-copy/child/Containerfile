@@ -1,0 +1,2 @@
+FROM cloudnova-nginx-base:v1
+
